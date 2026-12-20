@@ -1,62 +1,4 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プラン・料金｜きたむらミュージックスクール</title>
-    <meta name="description" content="「きたむらミュージックスクール」のプラン・料金ページです。">
-    <link rel="icon" href="./img/main-logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
-    <link rel="stylesheet" href="./css/style.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
-</head>
-<body>
-  <div id="container">
-
-    <header class="header">
-      <div class="l-header">
-        <div class="l_inner p-header">
-          <div class="p-header__logo">
-            <a href="./index.html" class="p-header__main-logo">
-              <span class="p-header__main-logo-image">
-                <img src="./img/main-logo.svg" alt="きたむらミュージックスクールのロゴ">
-              </span>
-              <span class="p-header__main-logo-textarea">
-                <span class="p-header__main-logo-name">きたむら</span>
-                <span class="p-header__main-logo-school">ミュージックスクール</span>
-              </span>
-            </a>
-          </div>
-
-          <!-- ヘッダーナビ -->
-          <nav class="l-header__nav" aria-label="ヘッダーナビゲーション">
-            <ul>
-              <li>
-                <a href="plan.html">料金</a>  
-              </li>
-              <li>
-                <a href="blog-list.html">ブログ</a>  
-              </li>
-              <li>
-                <a href="result-list.html">卒業実績</a>  
-              </li>
-            </ul>
-            <a href="contact-form.html" class="p-header__contact">お問い合わせ</a>
-          </nav>
-        </div>
-
-        <!-- ハンバーガーボタン -->
-        <button class="hamburger" id="js-hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </header>
-
+    <?php get_header(); ?>
     <main>
       <div class="main">
 
@@ -64,8 +6,8 @@
         <section class="p-plan-fv">
           <div class="p-plan-fv__bg-image">
             <picture>
-              <source media="(max-width: 767px)" srcset="./img/plan-sp.jpg">
-              <img src="./img/plan.jpg" alt="ギターとPCの画像">
+              <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/plan-sp.jpg">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/plan.jpg" alt="ギターとPCの画像">
             </picture>
           </div>
           <div class="p-plan-fv__contents">
@@ -74,13 +16,7 @@
         </section>
 
         <!-- パンくずリスト -->
-        <div class="c-breadcrumb">
-          <div class="l_inner">
-            <a href="index.html">ホーム</a>
-            <span class="c-breadcrumb__separator">&gt;</span>
-            <span>プラン・料金</span>
-          </div>
-        </div>
+        <?php get_template_part('template-parts/breadcrumbs'); ?>
 
         <!-- pricing -->
         <section id="pricing" class="p-plan-pricing">
@@ -89,7 +25,7 @@
             <div class="p-plan-pricing__structure">
               <span class="p-plan-pricing__admission">入会金 39,000円</span>
               <span class="p-plan-pricing__plus">
-                <img src="./img/plus.svg" alt="プラス記号">
+                <img src="<?php echo get_template_directory_uri(); ?>/img/plus.svg" alt="プラス記号">
               </span>
               <span class="p-plan-pricing__admission">月額料金</span>
             </div>
@@ -257,86 +193,11 @@
           </div>
         </section>
 
-        <!-- ページトップへ戻るボタン -->
-        <div class="p-fixed-buttons">
-          <a href="#top" class="p-fixed-buttons__top">
-            <img src="./img/top-button.svg" alt="ページトップへ戻るボタン">
-          </a>
-          <a href="contact-form.html" class="c-contact-btn">
-            お問い合わせ
-          </a>
-        </div>
+        <?php get_template_part('template-parts/fix-area'); ?>
 
       </div>
     </main>
 
-    <!-- footer -->
-    <footer>
-      <div class="footer">
-        <div class="footer__menu">
-          <ul class="footer__nav">
-            <li>
-              <a href="index.html">ホーム</a>  
-            </li>
-            <li>
-              <a href="plan.html">料金</a>  
-            </li>
-            <li>
-              <a href="blog-list.html">ブログ</a>  
-            </li>
-            <li>
-              <a href="result-list.html">卒業実績</a>  
-            </li>
-          </ul>
-        </div>
-        <div class="footer__logo">
-          <a href="index.html">
-            <img src="./img/logo-white.svg" alt="Logo">
-          </a>
-        </div>
-        <div class="footer__copyright">
-          <p>Copyright © 0000 KITAMURA music school Inc. <br class="sp">All Rights</p>
-        </div>
-        <div class="footer__sns">
-          <ul>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-twitter.svg" alt="twitter">
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-facebook.svg" alt="facebook">
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-youtube.svg" alt="youtube">
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-instagram.svg" alt="instagram">
-                </div>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-    </footer>
-
-  </div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-<script src="./js/main.js"></script>
-</body>
-</html>
+    <?php get_footer(); ?>
 
     

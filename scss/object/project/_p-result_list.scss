@@ -47,8 +47,11 @@
     }
   }
 
-  &__item-image {
+  &__item-image-area {
     position: relative;
+  }
+  
+  &__item-image {
     width: 38.7rem;
     margin-bottom: 2rem;
 

@@ -1,63 +1,5 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>きたむらミュージックスクール</title>
-    <meta name="description" content="「音楽で生きる」を叶える ミュージックスクール「きたむらミュージックスクール」の公式ホームページです。">
-    <link rel="icon" href="./img/main-logo.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
-    <link rel="stylesheet" href="./css/style.css">
-    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
-</head>
-<body>
-  <div id="container">
 
-    <header class="header">
-      <div class="l-header">
-        <div class="l_inner p-header">
-          <h1 class="p-header__logo">
-            <a href="./index.html" class="p-header__main-logo">
-              <span class="p-header__main-logo-image">
-                <img src="./img/main-logo.svg" alt="きたむらミュージックスクールのロゴ">
-              </span>
-              <span class="p-header__main-logo-textarea">
-                <span class="p-header__main-logo-name">きたむら</span>
-                <span class="p-header__main-logo-school">ミュージックスクール</span>
-              </span>
-            </a>
-          </h1>
-
-          <!-- ヘッダーナビ -->
-          <nav class="l-header__nav" aria-label="ヘッダーナビゲーション">
-            <ul>
-              <li>
-                <a href="plan.html">料金</a>  
-              </li>
-              <li>
-                <a href="blog-list.html">ブログ</a>  
-              </li>
-              <li>
-                <a href="result-list.html">卒業実績</a>  
-              </li>
-            </ul>
-            <a href="contact-form.html" class="p-header__contact">お問い合わせ</a>
-          </nav>
-
-        </div>
-
-        <!-- ハンバーガーボタン -->
-        <button class="hamburger" id="js-hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </header>
-
+  <?php get_header(); ?>
     <main>
       <div class="main">
 
@@ -65,8 +7,8 @@
         <section class="p-top-fv">
           <div class="p-top-fv__bg-image">
             <picture>
-              <source media="(max-width: 767px)" srcset="./img/FV-sp.jpg">
-              <img src="./img/FV.jpg" alt="女性がギターを弾いている">
+              <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/FV-sp.jpg">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/FV.jpg" alt="女性がギターを弾いている">
             </picture>
           </div>
           <div class="p-top-fv__contents">
@@ -80,8 +22,8 @@
           <p class="p-top-concept__text">私たちは音楽を愛するすべての人が、音<br class="sp">楽に熱狂できる世界を目指しています。</p>
           <span class="p-top-concept__image">
             <picture>
-              <source media="(max-width: 767px)" srcset="./img/semicircle-sp.svg">
-              <img src="./img/semicircle.svg" alt="女性がギターを弾いている">
+              <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/semicircle-sp.svg">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/semicircle.svg" alt="女性がギターを弾いている">
             </picture>
           </span>
           <div class="p-top-concept__items">
@@ -140,8 +82,8 @@
               <div class="p-top-reason__item p-top-reason-item js-fade">
                 <div class="p-top-reason__item-image">
                   <picture>
-                    <source media="(max-width: 767px)" srcset="./img/reason01-sp.jpg">
-                    <img src="./img/reason01.jpg" alt="犬を抱いている男性">
+                    <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/reason01-sp.jpg">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/reason01.jpg" alt="犬を抱いている男性">
                   </picture>
                 </div>
                 <div class="p-top-reason__item-textarea">
@@ -156,8 +98,8 @@
               <div class="p-top-reason__item p-top-reason-item js-fade">
                 <div class="p-top-reason__item-image">
                   <picture>
-                    <source media="(max-width: 767px)" srcset="./img/reason02-sp.jpg">
-                    <img src="./img/reason02.jpg" alt="会話する女性と男性">
+                    <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/reason02-sp.jpg">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/reason02.jpg" alt="会話する女性と男性">
                   </picture>
                 </div>
                 <div class="p-top-reason__item-textarea">
@@ -172,8 +114,8 @@
               <div class="p-top-reason__item p-top-reason-item js-fade">
                 <div class="p-top-reason__item-image">
                   <picture>
-                    <source media="(max-width: 767px)" srcset="./img/reason03-sp.jpg">
-                    <img src="./img/reason03.jpg" alt="ギターを持ちながら譜面を書く男性">
+                    <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/reason03-sp.jpg">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/reason03.jpg" alt="ギターを持ちながら譜面を書く男性">
                   </picture>
                 </div>
                 <div class="p-top-reason__item-textarea">
@@ -199,7 +141,7 @@
 
                 <a href="result-details.html" class="p-top-voice__item swiper-slide">
                   <div class="p-top-voice__image">
-                    <img src="img/voice01.jpg" alt="マイクで歌う男性">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/voice01.jpg" alt="マイクで歌う男性">
                   </div>
                   <h3>証券会社勤務　丸山さん</h3>
                   <p>昔やっていた音楽活動で、副収入が得られるようになったので、毎日充実するようになりました。</p>
@@ -207,7 +149,7 @@
 
                 <a href="result-details.html" class="p-top-voice__item swiper-slide">
                   <div class="p-top-voice__image">
-                    <img src="img/voice02.jpg" alt="犬を可愛がる女性">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/voice02.jpg" alt="犬を可愛がる女性">
                   </div>
                   <h3>IT会社勤務　S.Eさん</h3>
                   <p>プロの指導が受けられるので、技術が確実に上がるし、音楽への考え方とかも勉強できて最高です。</p>
@@ -215,7 +157,7 @@
 
                 <a href="result-details.html" class="p-top-voice__item swiper-slide">
                   <div class="p-top-voice__image">
-                    <img src="img/voice03.jpg" alt="ギターを弾く男性">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/voice03.jpg" alt="ギターを弾く男性">
                   </div>
                   <h3>都内大学生　田森さん</h3>
                   <p>就職する前にビジネスの事が学べるし、好きな音楽で稼げるようになったので選択肢が増えました。</p>
@@ -223,7 +165,7 @@
 
                 <a href="result-details.html" class="p-top-voice__item swiper-slide">
                   <div class="p-top-voice__image">
-                    <img src="img/voice01.jpg" alt="マイクで歌う男性">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/voice01.jpg" alt="マイクで歌う男性">
                   </div>
                   <h3>証券会社勤務　丸山さん</h3>
                   <p>昔やっていた音楽活動で、副収入が得られるようになったので、毎日充実するようになりました。</p>
@@ -231,7 +173,7 @@
 
                 <a href="result-details.html" class="p-top-voice__item swiper-slide">
                   <div class="p-top-voice__image">
-                    <img src="img/voice02.jpg" alt="犬を可愛がる女性">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/voice02.jpg" alt="犬を可愛がる女性">
                   </div>
                   <h3>IT会社勤務　S.Eさん</h3>
                   <p>プロの指導が受けられるので、技術が確実に上がるし、音楽への考え方とかも勉強できて最高です。</p>
@@ -239,7 +181,7 @@
 
                 <a href="result-details.html" class="p-top-voice__item swiper-slide">
                   <div class="p-top-voice__image">
-                    <img src="img/voice03.jpg" alt="ギターを弾く男性">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/voice03.jpg" alt="ギターを弾く男性">
                   </div>
                   <h3>都内大学生　田森さん</h3>
                   <p>就職する前にビジネスの事が学べるし、好きな音楽で稼げるようになったので選択肢が増えました。</p>
@@ -250,12 +192,12 @@
 
             <!-- 左矢印 -->
             <button class="p-top-voice__prev" type="button">
-              <img src="./img/arrow-l.svg" alt="左矢印">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/arrow-l.svg" alt="左矢印">
             </button>
 
             <!-- 右矢印 -->
             <button class="p-top-voice__next" type="button">
-              <img src="./img/arrow-r.svg" alt="右矢印">
+              <img src="<?php echo get_template_directory_uri(); ?>/img/arrow-r.svg" alt="右矢印">
             </button>
 
           </div>  
@@ -314,7 +256,7 @@
                   <span class="p-top-faq__question-text">
                     どのような生徒さんがどれぐらいの期間で稼いでいますか？
                   </span>
-                  <img class="p-top-faq__question-arrow" src="./img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
+                  <img class="p-top-faq__question-arrow" src="<?php echo get_template_directory_uri(); ?>/img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
                 </div>
 
                 <div class="p-top-faq__answer">
@@ -332,7 +274,7 @@
                   <span class="p-top-faq__question-text">
                     途中でプランを変更することは可能ですか？
                   </span>
-                  <img class="p-top-faq__question-arrow" src="./img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
+                  <img class="p-top-faq__question-arrow" src="<?php echo get_template_directory_uri(); ?>/img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
                 </div>
 
                 <div class="p-top-faq__answer">
@@ -350,7 +292,7 @@
                   <span class="p-top-faq__question-text">
                     入学金などの分割払いはできますか？
                   </span>
-                  <img class="p-top-faq__question-arrow" src="./img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
+                  <img class="p-top-faq__question-arrow" src="<?php echo get_template_directory_uri(); ?>/img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
                 </div>
 
                 <div class="p-top-faq__answer">
@@ -368,7 +310,7 @@
                   <span class="p-top-faq__question-text">
                     休学することも可能ですか？
                   </span>
-                  <img class="p-top-faq__question-arrow" src="./img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
+                  <img class="p-top-faq__question-arrow" src="<?php echo get_template_directory_uri(); ?>/img/faq-down-arrow.svg" alt="よくある質問の下向き矢印">
                 </div>
 
                 <div class="p-top-faq__answer">
@@ -394,8 +336,8 @@
                 <div class="p-top-blog__item-image">
                   <span class="p-top-blog__item-label">SNS</span>
                   <picture>
-                    <source media="(max-width: 767px)" srcset="./img/blog03-sp.jpg">
-                    <img src="./img/top-blog03.jpg" alt="マイクを持って歌っている女性">
+                    <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/blog03-sp.jpg">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/top-blog03.jpg" alt="マイクを持って歌っている女性">
                   </picture>
                 </div>
                 <div class="p-top-blog__item-textarea">
@@ -408,8 +350,8 @@
                 <div class="p-top-blog__item-image">
                   <span class="p-top-blog__item-label">集客方法</span>
                   <picture>
-                    <source media="(max-width: 767px)" srcset="./img/blog02-sp.jpg">
-                    <img src="./img/top-blog02.jpg" alt="悩んでいる男性">
+                    <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/blog02-sp.jpg">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/top-blog02.jpg" alt="悩んでいる男性">
                   </picture>
                 </div>
                 <div class="p-top-blog__item-textarea">
@@ -422,8 +364,8 @@
                 <div class="p-top-blog__item-image">
                   <span class="p-top-blog__item-label">ギター</span>
                   <picture>
-                    <source media="(max-width: 767px)" srcset="./img/blog01-sp.jpg">
-                    <img src="./img/top-blog01.jpg" alt="ギターを弾いている">
+                    <source media="(max-width: 767px)" srcset="<?php echo get_template_directory_uri(); ?>/img/blog01-sp.jpg">
+                    <img src="<?php echo get_template_directory_uri(); ?>/img/top-blog01.jpg" alt="ギターを弾いている">
                   </picture>
                 </div>
                 <div class="p-top-blog__item-textarea">
@@ -439,83 +381,9 @@
           </div>
         </section>
 
-        <!-- ページトップへ戻るボタン -->
-        <div class="p-fixed-buttons">
-          <a href="#top" class="p-fixed-buttons__top">
-            <img src="./img/top-button.svg" alt="ページトップへ戻るボタン">
-          </a>
-          <a href="contact-form.html" class="c-contact-btn">
-            お問い合わせ
-          </a>
-        </div>
-      </div> 
+        
+      </div>
+      <?php get_template_part('template-parts/fix-area'); ?> 
     </main>
 
-    <!-- footer -->
-    <footer>
-      <div class="footer">
-        <div class="footer__menu">
-          <ul class="footer__nav">
-            <li>
-              <a href="index.html">ホーム</a>  
-            </li>
-            <li>
-              <a href="plan.html">料金</a>  
-            </li>
-            <li>
-              <a href="blog-list.html">ブログ</a>  
-            </li>
-            <li>
-              <a href="result-list.html">卒業実績</a>  
-            </li>
-          </ul>
-        </div>
-        <div class="footer__logo">
-          <a href="index.html">
-            <img src="./img/logo-white.svg" alt="Logo">
-          </a>
-        </div>
-        <div class="footer__copyright">
-          <p>Copyright © 0000 KITAMURA music school Inc. <br class="sp">All Rights</p>
-        </div>
-        <div class="footer__sns">
-          <ul>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-twitter.svg" alt="twitter">
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-facebook.svg" alt="facebook">
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-youtube.svg" alt="youtube">
-                </div>
-              </a>
-            </li>
-            <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
-                <div class="sns-link">
-                  <img src="./img/icon-instagram.svg" alt="instagram">
-                </div>
-              </a>
-            </li>
-          </ul>
-        </div>
-
-      </div>
-    </footer>
-
-  </div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-<script src="./js/main.js"></script>
-</body>
-</html>
+  <?php get_footer(); ?>  

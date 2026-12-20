@@ -1,0 +1,37 @@
+@use '../../foundation/variable' as *;
+@use '../../foundation/mixin' as *;
+
+.c-related-articles {
+  &--result.p-blog-detail__main-related {
+		@include pc {
+			width: 100%;
+			padding-top: 0.6rem;
+
+			.p-blog-detail__main-related-head {
+				width: 100%;
+				height: 5rem;
+			}
+			.p-blog-detail__main-related-image {
+				width: 26rem;
+				height: auto;
+				aspect-ratio: 260 / 183;
+			}
+			.p-blog-detail__main-related-label {
+				width: 10rem;
+			}
+		}
+		
+    @include sp {
+			width: 100%;
+			margin-top: -0.2rem;
+
+			.p-blog-detail__main-related-items {
+				row-gap: 2rem;
+				margin-bottom: 0; 
+			}
+			.p-blog-detail__main-related-title {
+				margin-top: 0;
+			}
+		}
+	}
+}

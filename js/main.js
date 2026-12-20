@@ -39,14 +39,6 @@ const voiceSwiper = new Swiper(".p-top-voice__swiper", {
   }
 });
 
-// スライドで、一番最初の記事をとって、最後に移動
-// $(".p-top-voice__next").click(function() {
-//   const firstItem = $(".p-top-voice__item").first();
-
-//   $(".p-top-voice__swiper-wrapper").append(firstItem);
-// });
-
-// アコーディオンの開閉
 $(".p-top-faq__question, .p-top-faq__answer").on("click", function() {
   const $item = $(this).closest(".p-top-faq__item");
   const $question = $item.find(".p-top-faq__question");
@@ -81,6 +73,8 @@ const fixedButtons = document.querySelector(".p-fixed-buttons");
 const footer = document.querySelector("footer");
 
 function adjustFixedButtons() {
+
+  if (!fixedButtons || !footer) return;
 
   const footerTop = footer.getBoundingClientRect().top;
   const windowHeight = window.innerHeight;
@@ -128,45 +122,62 @@ const updateScrollbar = () => {
   thumb.style.transform = `translateX(${move}px)`;
 };
 
-scrollArea.addEventListener('scroll', updateScrollbar);
-window.addEventListener('resize', updateScrollbar);
+if (scrollArea && scrollbar && thumb) {
+  scrollArea.addEventListener('scroll', updateScrollbar);
+  window.addEventListener('resize', updateScrollbar);
+  
+  updateScrollbar();
+  
+  
+  let isDragging = false;
+  let startX = 0;
+  let startScrollLeft = 0;
+  
+  thumb.addEventListener('pointerdown', (e) => {
+    isDragging = true;
+  
+    startX = e.clientX;
+    startScrollLeft = scrollArea.scrollLeft;
+  
+    thumb.setPointerCapture(e.pointerId);
+  });
 
-updateScrollbar();
+  thumb.addEventListener('pointermove', (e) => {
+    if (!isDragging) return;
+  
+    const moveX = e.clientX - startX;
+  
+    const maxScroll =
+      scrollArea.scrollWidth - scrollArea.clientWidth;
+  
+    const maxThumbMove =
+      scrollbar.clientWidth - thumb.clientWidth;
+  
+    const scrollAmount =
+      (moveX / maxThumbMove) * maxScroll;
+  
+    scrollArea.scrollLeft =
+      startScrollLeft + scrollAmount;
+  });
+  
+  thumb.addEventListener('pointerup', (e) => {
+    isDragging = false;
+  
+    thumb.releasePointerCapture(e.pointerId);
+  });
+}
 
 
-let isDragging = false;
-let startX = 0;
-let startScrollLeft = 0;
+// お問い合わせ送信完了後のページ遷移
+document.addEventListener('DOMContentLoaded', function() {
 
-thumb.addEventListener('pointerdown', (e) => {
-  isDragging = true;
+  const form = document.querySelector('.p-contact-form__contents .snow-monkey-form');
 
-  startX = e.clientX;
-  startScrollLeft = scrollArea.scrollLeft;
-
-  thumb.setPointerCapture(e.pointerId);
-});
-
-thumb.addEventListener('pointermove', (e) => {
-  if (!isDragging) return;
-
-  const moveX = e.clientX - startX;
-
-  const maxScroll =
-    scrollArea.scrollWidth - scrollArea.clientWidth;
-
-  const maxThumbMove =
-    scrollbar.clientWidth - thumb.clientWidth;
-
-  const scrollAmount =
-    (moveX / maxThumbMove) * maxScroll;
-
-  scrollArea.scrollLeft =
-    startScrollLeft + scrollAmount;
-});
-
-thumb.addEventListener('pointerup', (e) => {
-  isDragging = false;
-
-  thumb.releasePointerCapture(e.pointerId);
+  if (form) {
+    form.addEventListener('smf.submit', function(event) {
+      if (event.detail.status === 'complete') {
+        window.location.href = '/contact-send/';
+      }
+    });
+  } 
 });
