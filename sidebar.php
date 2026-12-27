@@ -16,14 +16,9 @@
 				<p>ブログ内を検索</p>
 			</div>
 			<div class="p-blog-detail__sidebar-search-body">
-				<form action="search.html" class="p-blog-detail__sidebar-search-form" method="get">
-					<input type="search" class="p-blog-detail__sidebar-search-input" name="search" placeholder="">
-					<button type="submit" class="p-blog-detail__sidebar-search-button" aria-label="検索">
-						<span class="p-blog-detail__sidebar-search-button-icon">
-							<img src="<?php echo get_template_directory_uri(); ?>/img/icon-search.svg" alt="虫眼鏡">
-						</span>
-					</button>
-				</form>
+				
+				  <?php get_search_form(); ?>
+        
 			</div>
 		</div>
 

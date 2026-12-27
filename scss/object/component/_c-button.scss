@@ -139,3 +139,11 @@
   }
 }
 
+.c-button {
+  margin-bottom: 9rem;
+
+  @include sp {
+    margin-bottom: 5rem;
+  }
+}
+

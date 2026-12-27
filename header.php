@@ -14,7 +14,7 @@
 	<?php wp_head(); ?>
 </head>
 
-<body>
+<body style="display: none;">
   <div id="container">
 
     <header class="header">
@@ -41,20 +41,26 @@
           <?php endif; ?>
 
           <!-- ヘッダーナビ -->
-          <nav class="l-header__nav" aria-label="ヘッダーナビゲーション">
-            <ul>
-              <li>
-                <a href="plan.html">料金</a>  
-              </li>
-              <li>
-                <a href="blog-list.html">ブログ</a>  
-              </li>
-              <li>
-                <a href="result-list.html">卒業実績</a>  
-              </li>
-            </ul>
-            <a href="contact-form.html" class="p-header__contact">お問い合わせ</a>
-          </nav>
+          <div class="p-header__right">
+            <nav class="l-header__nav" aria-label="ヘッダーナビゲーション">
+              <?php
+              wp_nav_menu(
+                array(
+                  'menu_class'     => 'l-header__nav-ul',
+                  'theme_location' => 'primary',
+                  'container'      => false,
+                )
+              );
+              ?>
+            </nav>
+  
+            <!-- お問い合わせボタン -->
+            <a href= "<?php echo esc_url(home_url('/contact/')); ?>"
+              class="p-header__contact">
+              お問い合わせ
+            </a>
+
+          </div>
 
         </div>
 

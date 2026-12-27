@@ -88,6 +88,11 @@ function my_page_conditions($query)
       // 表示件数を指定
       $query->set('posts_per_page', 10);
     }
+
+    // 検索結果ページの場合
+    if ($query->is_search()) {
+        $query->set('post_type', 'blog');
+    }
   }
 }
 add_action('pre_get_posts', 'my_page_conditions');
@@ -112,3 +117,60 @@ add_filter('snow_monkey_forms/validator/error_message',
   10,
   2
   );
+
+//管理画面「外観＞メニュー」を表示
+function register_my_menus()
+{
+  register_nav_menus(array(
+    'primary' => 'Primary Menu',
+    'footer'  => 'Footer Menu',
+  ));
+}
+add_action('after_setup_theme', 'register_my_menus');
+
+
+// 複数キーワードをOR検索に変更
+function custom_or_search($search, $query)
+{
+  global $wpdb;
+
+  if (is_admin() || !$query->is_search() || !$query->is_main_query()) {
+    return $search;
+  }
+
+  $keyword = trim($query->get('s'));
+
+  if ($keyword === '') {
+    return $search;
+  }
+
+  // 半角英数字１文字の場合は０件にする
+  if (preg_match('/^[a-zA-Z0-9]$/', $keyword)) {
+    return ' AND 1=0';
+  }
+
+  $keyword = preg_split('/[\s　]+/u', $keyword);
+  $conditions = array();
+
+  foreach ($keyword as $word) {
+    $like = '%' . $wpdb->esc_like($word) . '%';
+
+    $conditions[] = $wpdb->prepare(
+      "({$wpdb->posts}.post_title LIKE %s
+      OR {$wpdb->posts}.post_content LIKE %s
+      OR {$wpdb->posts}.post_excerpt LIKE %s)",
+      $like,
+      $like,
+      $like
+    );
+  }
+
+  $search = ' AND (' . implode(' OR ', $conditions) . ')';
+
+  if (!is_user_logged_in()) {
+    $search .= " AND ({$wpdb->posts}.post_password = '')";
+  }
+
+  return $search;
+}
+add_filter('posts_search', 'custom_or_search', 10, 2);

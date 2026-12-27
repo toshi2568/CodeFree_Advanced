@@ -2,20 +2,26 @@
 @use '../../foundation/mixin' as *;
 
 .footer__nav {
-  display: flex;
-  justify-content: center;
-  column-gap: 3.2rem;
   padding-top: 4.4rem;
 
-  li {
-    a {
-      font-size: 1.7rem;
-      line-height: calc(33 / 17);
-      font-weight: 700;
-      transition: opacity 0.4s ease;
+  .footer__nav-ul {
+    display: flex;
+    justify-content: center;
+    column-gap: 3.2rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 
-      &:hover {
-        opacity: 0.7;
+    li {
+      a {
+        font-size: 1.7rem;
+        line-height: calc(33 / 17);
+        font-weight: 700;
+        transition: opacity 0.4s ease;
+  
+        &:hover {
+          opacity: 0.7;
+        }
       }
     }
   }

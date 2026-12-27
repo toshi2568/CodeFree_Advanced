@@ -1,3 +1,5 @@
+$('body').show();
+
 // ハンバーガーメニュー開く、閉じる
 $("#js-hamburger").click(function() {
   $(".hamburger").toggleClass("is-active");

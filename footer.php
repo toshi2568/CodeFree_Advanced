@@ -1,21 +1,16 @@
 <!-- フッター -->
     <footer>
       <div class="footer">
-        <div class="footer__menu">
-          <ul class="footer__nav">
-            <li>
-              <a href="index.html">ホーム</a>  
-            </li>
-            <li>
-              <a href="plan.html">料金</a>  
-            </li>
-            <li>
-              <a href="blog-list.html">ブログ</a>  
-            </li>
-            <li>
-              <a href="result-list.html">卒業実績</a>  
-            </li>
-          </ul>
+        <div class="footer__nav">
+          <?php
+          wp_nav_menu(
+            array(
+              'menu_class'     => 'footer__nav-ul',
+              'theme_location' => 'footer',
+              'container'      => false,
+            )
+          );
+          ?>
         </div>
         <div class="footer__logo">
           <a href="index.html">

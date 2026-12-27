@@ -25,6 +25,14 @@
     align-items: center;
     column-gap: 3.3rem;
 
+    .menu-contact {
+      display: none;
+
+      @include sp {
+        display: block;
+      }
+    }
+
     ul {
       display: flex;
       height: 8rem;
