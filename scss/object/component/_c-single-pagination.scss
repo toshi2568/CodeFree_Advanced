@@ -1,0 +1,25 @@
+@use '../../foundation/variable' as *;
+@use '../../foundation/mixin' as *;
+
+.c-single-pagination {
+
+  &--result.p-blog-detail__main-pager {
+    @include pc {
+      justify-content: space-between;
+
+      .p-blog-detail__main-pager-item {
+        width: 34rem;
+				margin-top: 1rem;
+      }
+
+      .p-blog-detail__main-pager-head-left,
+      .p-blog-detail__main-pager-head-right {
+        width: 100%;
+			}
+
+			.p-blog-detail__main-pager-text {
+				width: 22.7rem;
+			}
+    }
+  }
+}

@@ -1,2 +1,20 @@
 @use '../../foundation/variable' as *;
 @use '../../foundation/mixin' as *;
+
+// PCで非表示
+.pc-none {
+  display: none;
+
+	@include sp {
+		display: block;
+	}
+}
+
+//　SPで非表示
+.sp-none {
+	@include sp {
+		display: none;
+	}
+}
+
+
