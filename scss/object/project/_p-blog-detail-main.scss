@@ -40,6 +40,7 @@
     img {
       width: 100%;
       aspect-ratio: 600 / 350;
+      object-fit: cover;
 
       @include sp {
         aspect-ratio: 335 / 200;
@@ -184,7 +185,7 @@
     @include sp {
       font-size: 1.6rem;
       line-height: calc(30 / 16);
-      margin-bottom: 6.9rem;
+      margin-bottom: 3.8rem;
     }
   }
 
@@ -206,7 +207,7 @@
     @include sp {
       font-size: 1.6rem;
       line-height: calc(30 / 16);
-      padding-bottom: 3.85rem;
+      padding-bottom: 3.6rem;
       margin-bottom: 5.2rem;
     }
   }
@@ -297,13 +298,13 @@
   &__main-pager {
     display: flex;
     column-gap: 7.9rem;
-    margin-top: 5.4rem;
-    margin-bottom: 9.2rem;
+    margin-top: 4.6rem;
+    margin-bottom: 10rem;
 
 
     @include sp {
       column-gap: 2.2rem;
-      margin-bottom: 6.6rem;
+      margin-bottom: 6rem;
     }
   }
 

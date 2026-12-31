@@ -3,8 +3,6 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>きたむらミュージックスクール</title>
-	<meta name="description" content="「音楽で生きる」を叶える ミュージックスクール「きたむらミュージックスクール」の公式ホームページです。">
 	<link rel="icon" href="<?php echo get_template_directory_uri(); ?>/img/main-logo.svg" type="image/svg+xml">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 	<link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/css/style.css">
