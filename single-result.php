@@ -94,16 +94,9 @@
         <!-- ページトップへ戻るボタン -->
         <?php get_template_part('template-parts/fix-area'); ?>
 
-				<!-- ページトップへ戻るボタン -->
-        <?php get_template_part('template-parts/fix-area'); ?>
       </div>
     </main>
 
     <?php get_footer(); ?>
 
-  </div>
-<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-<script src="./js/main.js"></script>
-</body>
-</html>
             

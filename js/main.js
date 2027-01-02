@@ -178,7 +178,7 @@ document.addEventListener('DOMContentLoaded', function() {
   if (form) {
     form.addEventListener('smf.submit', function(event) {
       if (event.detail.status === 'complete') {
-        window.location.href = '/contact-send/';
+        window.location.href = '/site-07/contact-send/';
       }
     });
   } 

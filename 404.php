@@ -23,7 +23,7 @@
             </div>
             <!-- ホームへ戻るボタン -->
             <div class="c-home-button">
-              <a href=<?php echo esc_url( home_url( '/' ) ); ?>">ホームへ戻る</a>
+              <a href="<?php echo esc_url( home_url( '/' ) ); ?>">ホームへ戻る</a>
             </div>
           </div>
         </section>

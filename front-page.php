@@ -228,7 +228,7 @@
             <div class="p-top-faq__items">
 
               <div class="p-top-faq__item">
-                <div class="p-top-faq__question" type="button">
+                <div class="p-top-faq__question">
                   <div class="p-top-faq__question-icon">Q</div> 
                   <span class="p-top-faq__question-text">
                     どのような生徒さんがどれぐらいの期間で稼いでいますか？
@@ -237,16 +237,16 @@
                 </div>
 
                 <div class="p-top-faq__answer">
-                  <span class="p-top-faq__answer-inner">
+                  <div class="p-top-faq__answer-inner">
                     <div class="p-top-faq__answer-icon">A</div>
                     <span class="p-top-faq__answer-text">
                       学生さんから社会人の方が早くて半年で収益を得ています。
                     </span>
-                  </span>
+                  </div>
                 </div>
               </div>
               <div class="p-top-faq__item">
-                <div class="p-top-faq__question" type="button">
+                <div class="p-top-faq__question">
                   <div class="p-top-faq__question-icon">Q</div> 
                   <span class="p-top-faq__question-text">
                     途中でプランを変更することは可能ですか？
@@ -264,7 +264,7 @@
                 </div>
               </div>
               <div class="p-top-faq__item">
-                <div class="p-top-faq__question" type="button">
+                <div class="p-top-faq__question">
                   <div class="p-top-faq__question-icon">Q</div> 
                   <span class="p-top-faq__question-text">
                     入学金などの分割払いはできますか？
@@ -282,7 +282,7 @@
                 </div>
               </div>
               <div class="p-top-faq__item">
-                <div class="p-top-faq__question" type="button">
+                <div class="p-top-faq__question">
                   <div class="p-top-faq__question-icon">Q</div> 
                   <span class="p-top-faq__question-text">
                     休学することも可能ですか？

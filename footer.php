@@ -13,7 +13,7 @@
           ?>
         </div>
         <div class="footer__logo">
-          <a href="index.html">
+          <a href="<?php echo esc_url(home_url('/')); ?>">
             <img src="<?php echo get_template_directory_uri(); ?>/img/logo-white.svg" alt="Logo">
           </a>
         </div>
@@ -23,28 +23,28 @@
         <div class="footer__sns">
           <ul>
             <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer">
                 <div class="sns-link">
                   <img src="<?php echo get_template_directory_uri(); ?>/img/icon-twitter.svg" alt="twitter">
                 </div>
               </a>
             </li>
             <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
                 <div class="sns-link">
                   <img src="<?php echo get_template_directory_uri(); ?>/img/icon-facebook.svg" alt="facebook">
                 </div>
               </a>
             </li>
             <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
                 <div class="sns-link">
                   <img src="<?php echo get_template_directory_uri(); ?>/img/icon-youtube.svg" alt="youtube">
                 </div>
               </a>
             </li>
             <li>
-              <a href="" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">
                 <div class="sns-link">
                   <img src="<?php echo get_template_directory_uri(); ?>/img/icon-instagram.svg" alt="instagram">
                 </div>
